@@ -46,7 +46,7 @@ const PAGE = {
     {
       "title": "Manufacturing Defect Detection with CNNs",
       "meta": "Group 2 · Anushree Sabnis, Chirag Satpathy, Juee Chandrachud, Ricky Castro",
-      "body": "Our team compared YOLOv9 and YOLOv11 for 3D-print defect detection and connected Python inference to an Arduino LED alert. The best reported mAP50 was 0.147. The prototype worked as an integrated system, but detection performance was limited.",
+      "body": "I worked on the data and model training for our team’s 3D-print defect detector. We compared YOLOv9 and YOLOv11 and connected Python inference to an Arduino LED alert. The demonstration generally worked, but detections were sensitive to camera setup; the best reported mAP50 was 0.147.",
       "stack": null,
       "readmoreHref": "defect-detection.html",
       "readmoreLabel": "Read the full case study →"
@@ -54,7 +54,7 @@ const PAGE = {
     {
       "title": "Machining Strategy & Cost Estimation",
       "meta": "Group 3 · Jesse Barkley, Emmanuel George, Ricky Castro",
-      "body": "Our team estimated the cost of CNC machining an aluminum bracket, including material, setup, cycle time, and tooling. We compared our estimates with Toolpath and Xometry at 1-, 10-, and 100-unit volumes. Our result was within 10% of an independent estimator for the compared case. Actual manufacturing costs were not measured.",
+      "body": "Our team estimated CNC machining costs for an aluminum bracket, accounting for material, setup, cycle time, and tooling. We compared the estimates with Toolpath and Xometry at 1-, 10-, and 100-unit volumes to examine how production quantity affected cost.",
       "stack": [
         "Cost estimation modeling",
         "CNC process planning",
@@ -66,11 +66,11 @@ const PAGE = {
     {
       "title": "Text-to-CAD Workflow",
       "meta": "Group 3 · Jesse Barkley, Emmanuel George, Ricky Castro",
-      "body": "Our team used Gemini 3.0 Pro to generate OpenSCAD code for a dimensioned corner bracket. We revised the prompts with specific geometric corrections and reached a part matching the project specification in four iterations.",
+      "body": "Our team used Gemini and OpenSCAD to generate a 20 mm corner bracket from a reference drawing. Across four prompting rounds, we corrected the fillet, added missing chamfers, and set the wall thickness to 3 mm. Checking and correcting the generated geometry was the central part of the workflow.",
       "stack": [
         "OpenSCAD",
-        "Gemini 3.0 Pro",
-        "Prompt engineering",
+        "Gemini",
+        "Geometric checking",
         "Parametric CAD generation"
       ],
       "readmoreHref": null

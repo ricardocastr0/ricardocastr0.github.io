@@ -9,8 +9,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="nav.css">
+<link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <script>window.NAV_BASE = "";</script>
 <div id="site-nav"></div>
 
@@ -40,7 +42,7 @@ const SITE = {
       "value": "May 2027"
     }
   ],
-  "thesis": "I build robots and the hardware that runs them. My projects include a 1 m walking biped, robotic-hand mechanisms, and industrial sensing systems.",
+  "thesis": "I design and build mechanical systems, from welding fixtures and motorized scissors to a walking robot. My work connects CAD and simulation with fabrication, electronics, and testing.",
   "links": [
     {
       "label": "Download résumé (PDF)",
@@ -61,14 +63,18 @@ const SITE = {
     }
   ],
   "about": {
-    "body": "I'm a BS/MS Mechanical Engineering student at Carnegie Mellon, graduating in May 2027. I want to work on humanoids, robotic hands, and manipulation. My experience includes mechanical design, actuator and sensor integration, controls, and prototyping. Outside the lab, I'm Vice President of CMU's ASME chapter and lead set design for Greek Sing. I speak English and Spanish."
+    "paragraphs": [
+      "I'm a BS/MS mechanical engineering student at Carnegie Mellon University, graduating in May 2027. I'm interested in robotics, dynamics, and control, especially how mechanical design and contact dynamics shape what a robot can do.",
+      "I enjoy working across the development of a robotic system, from deriving its dynamics and building simulations to designing, manufacturing, and testing the hardware. My experience in robotic locomotion, mechanism design, and industrial automation has shaped how I work: start with the fundamentals, question assumptions, and use physical experiments to guide the next design decision.",
+      "I want to develop robots that improve safety and reliability in industrial environments and enable exploration in places people cannot easily reach. I'm interested in both building those systems and contributing to the fundamental knowledge that makes them possible."
+    ]
   },
   "experience": [
     {
       "role": "Robotics Research Assistant",
       "org": "Robomechanics Lab, CMU",
       "date": "Apr 2025 – Present",
-      "note": "Designed and built a 1 m quasi-passive biped, with MuJoCo design exploration, PD control, and Raspberry Pi 5/CAN actuator integration. First author of a submitted paper.",
+      "note": "Designed and built a 1 m, 8 kg biped, connecting MuJoCo simulation, PD control, and hardware testing. Now using walking trials to refine the simulation; first author of a submitted paper.",
       "href": "projects/bigfoot.html",
       "featured": true
     },
@@ -76,21 +82,15 @@ const SITE = {
       "role": "Automation Intern",
       "org": "Nucor",
       "date": "May – Aug 2026",
-      "note": ".NET vibration-anomaly detector using signal processing and regression, plus an IMU/ESP32-S3 crane-orientation display mounted to the main remote controller.",
+      "note": "MQTT sensor integration, cloud SQL logging, ridge regression, and a web HMI for vibration monitoring; roll-stand mechanical analysis and a controller-mounted crane-direction display.",
       "href": "projects/nucor.html"
     },
     {
       "role": "Mechanical Design Intern",
       "org": "Origami Robotics",
       "date": "Aug 2025 – Jan 2026",
-      "note": "Onshape/FeatureScript mechanism design, finger and linkage prototyping, and glove potentiometer-to-servo control for a robotic hand.",
+      "note": "Printed robotic-hand linkages and FeatureScript automation for knuckle positioning, alongside glove potentiometer-to-servo control.",
       "href": "projects/origami.html"
-    },
-    {
-      "role": "Research Assistant",
-      "org": "NeuroMechatronics Lab, CMU",
-      "date": "Dec 2024 – May 2025",
-      "note": "Designed and fabricated a fiber-reinforced printed wrist module for a hand exoskeleton targeting finger mobility rehabilitation."
     },
     {
       "role": "Teaching Assistant / Grader",
@@ -102,7 +102,8 @@ const SITE = {
       "role": "Manufacturing Intern",
       "org": "Manufacturing Futures Institute, CMU",
       "date": "May – Aug 2024",
-      "note": "Programmed MIG and laser welding workflows on the Lincoln Electric Classmate Laser via FANUC controller; designed a 30° tiltable modular fixturing table, machined on HAAS CNC and waterjet."
+      "note": "Programmed MIG and laser welding workflows on the Lincoln Electric Classmate Laser via FANUC controller; designed a 30° tiltable modular fixturing table, machined on HAAS CNC and waterjet.",
+      "href": "projects/mfi.html"
     }
   ],
   "leadership": [
@@ -116,50 +117,73 @@ const SITE = {
       "role": "Sets Chair",
       "org": "Greek Sing, Phi Delta Theta, CMU",
       "date": "Aug 2024 – Present",
-      "note": "Led sets for two musicals, learning wood fabrication and building large structures with creative teams. Work included a modular staircase, SolidWorks drawings, budgeting, and backstage coordination.",
+      "note": "Led design and fabrication for two productions. For the Spring 2025 Barbie show, built a wheeled, modular 180° staircase with latching sections and managed a $1,700 materials budget.",
       "href": "projects/academic-projects.html#greek-sing-sets"
     },
     {
       "role": "Booth Committee Member",
       "org": "Spring Carnival, CMU",
       "date": "",
-      "note": "Learned woodworking and large-scale assembly through a collaborative build, working from drawings and solving attachment problems alongside the creative work.",
+      "note": "Helped build Spring Carnival Booth over three spring semesters, coordinating construction work with a chapter of more than 70 members.",
       "href": "projects/academic-projects.html#booth-committee"
     }
   ],
   "hubs": [
     {
       "title": "Bigfoot walking biped",
-      "eyebrow": "Robotics hardware · Controls",
-      "body": "My research in mechanical design, simulation, and control integration for a 1 m quasi-passive biped. A brief overview ahead of publication.",
+      "eyebrow": "CMU robotics research · 2025–present",
+      "body": "I designed and built a 1 m, 8 kg biped and connected its simulation to hardware testing. Adjusting its starting tilt helped resolve a startup problem that controller tuning alone had not fixed.",
+      "image": "media/bigfoot-cad-hardware-simulation.png",
+      "alt": "Bigfoot shown in three side-by-side views: CAD assembly, built robot, and MuJoCo simulation",
+      "caption": "Bigfoot in CAD, hardware, and MuJoCo, from left to right.",
       "links": [
         {
-          "label": "Research overview →",
+          "label": "Research overview",
           "href": "projects/bigfoot.html"
         }
       ]
     },
     {
-      "title": "Robotic-hand mechanisms",
-      "eyebrow": "Origami Robotics · Internship",
-      "body": "I designed parametric mechanisms, prototyped fingers and linkages, and worked on glove-to-servo control for a robotic hand.",
+      "title": "Hitch-mounted bike carrier",
+      "eyebrow": "CAD & structural analysis · Spring 2026",
+      "body": "I created the overall assembly and worked on FEA at the hitch connection for a folding two-bike rack. Team material revisions reduced the CAD-estimated mass from 80.2 to 27.6 kg; the project remained a design study.",
+      "image": "media/bike-carrier-render.png",
+      "alt": "CAD render showing the bike carrier folded and open",
+      "caption": "Folded and open configurations in CAD.",
       "links": [
         {
-          "label": "Mechanisms & contribution →",
-          "href": "projects/origami.html"
+          "label": "Bike carrier project",
+          "href": "projects/intro-cad-cae.html"
         }
       ]
     },
     {
-      "title": "Industrial sensing",
-      "eyebrow": "Nucor · Internship",
-      "body": "I developed a vibration-anomaly detector in .NET and a crane-orientation display that attaches to the main remote controller.",
+      "title": "Motor-controlled scissors",
+      "eyebrow": "Team prototype · Fall 2025",
+      "body": "I worked mainly on electronics, PID modeling, and Arduino code, using encoder feedback to track blade position. The team tested the prototype on paper, herbs, and thin cardboard.",
+      "image": "media/scissors.png",
+      "alt": "Motorized scissors prototype with the cutting head detached from its housing",
+      "caption": "Built prototype with removable cutting head.",
       "links": [
         {
-          "label": "Two systems & contribution →",
-          "href": "projects/nucor.html"
+          "label": "Scissors project",
+          "href": "projects/mechanical-design.html"
         }
       ]
+    },
+    {
+      "title": "Tilting welding fixture",
+      "eyebrow": "MFI internship · Summer 2024",
+      "body": "I designed and fabricated a tilting table so a welding robot could reach more workpiece angles. The slot layout had to allow rotation while staying within the table’s footprint.",
+      "links": [
+        {
+          "label": "Fixture design & fabrication",
+          "href": "projects/mfi.html"
+        }
+      ],
+      "image": "media/mfi-table-tilted.jpg",
+      "alt": "Completed MFI fixturing table tilted on its frame",
+      "caption": "The fabricated table in its tilted configuration."
     }
   ],
   "capabilities": [
@@ -187,7 +211,7 @@ const SITE = {
   "contact": {
     "body": "Seeking full-time mechanical design, mechatronics, robotics hardware, integration, and test roles after my expected May 2027 graduation. I’m especially interested in teams building humanoids, robotic hands, and manipulation systems. Email is the best way to reach me."
   },
-  "footerNote": "Built and maintained by hand. Last revised September 2026."
+  "footerNote": "Ricardo Castro · Mechanical engineering portfolio · November 2026"
 };
 </script>
 
@@ -195,151 +219,9 @@ const SITE = {
 <!--  STOP. Nothing below this line needs to change.               -->
 <!-- ============================================================= -->
 
-<style>
-:root{
-  --paper:#E6EAEC;
-  --paper-2:#DCE1E4;
-  --ink:#15181B;
-  --ink-2:#4A5257;
-  --rule:#A9B3B9;
-  --blue:#1B4FD1;
-  --stress:#D93B16;
-  --card:#F2F4F5;
-}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{
-  margin:0;
-  background:var(--paper);
-  color:var(--ink);
-  font-family:"IBM Plex Sans",system-ui,-apple-system,sans-serif;
-  font-size:17px;
-  line-height:1.62;
-  background-image:linear-gradient(var(--paper-2) 1px,transparent 1px),linear-gradient(90deg,var(--paper-2) 1px,transparent 1px);
-  background-size:28px 28px;
-}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-a{color:inherit}
-:focus-visible{outline:2.5px solid var(--blue);outline-offset:3px}
 
-.eyebrow{
-  font-family:"IBM Plex Mono",ui-monospace,monospace;
-  font-size:11.5px;font-weight:500;letter-spacing:.16em;
-  text-transform:uppercase;color:var(--ink-2);
-}
 
-/* ---- hero ---- */
-.hero{padding:56px 0 40px}
-.hero-name{
-  font-family:"Archivo",system-ui,sans-serif;
-  font-variation-settings:"wdth" 112,"wght" 800;
-  font-weight:800;
-  font-size:clamp(44px,9vw,92px);
-  line-height:.9;letter-spacing:-.03em;
-  margin:14px 0 0;text-transform:uppercase;
-}
-.hero-rule{height:2px;background:var(--ink);margin:26px 0 0}
-.titleblock{
-  display:grid;grid-template-columns:repeat(4,1fr);
-  border:1px solid var(--rule);border-top:none;
-}
-.tb-cell{padding:11px 13px;border-right:1px solid var(--rule);min-width:0}
-.tb-cell:last-child{border-right:none}
-.tb-label{
-  font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.14em;
-  text-transform:uppercase;color:var(--ink-2);display:block;margin-bottom:3px;
-}
-.tb-value{font-size:14px;font-weight:500;line-height:1.35}
-.thesis{
-  max-width:60ch;margin:34px 0 0;font-size:clamp(18px,2.3vw,21px);
-  line-height:1.55;color:var(--ink);
-}
-.availability{font-size:15px;color:var(--ink-2);margin:18px 0 0;max-width:65ch}
-.more-work{font-size:15px;line-height:1.8;margin-top:22px}
-.hub{min-width:0}
-.links{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 0;padding:0;list-style:none}
-.links a{
-  display:inline-block;padding:9px 16px;border:1.5px solid var(--ink);
-  font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.06em;
-  text-transform:uppercase;text-decoration:none;background:transparent;
-  transition:background .16s ease,color .16s ease;
-}
-.links a:hover{background:var(--ink);color:var(--paper)}
-
-/* ---- section heads ---- */
-.sec{padding:56px 0 0;scroll-margin-top:24px}
-.sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:30px}
-.sec-head h2{
-  font-family:"Archivo",sans-serif;font-variation-settings:"wdth" 108,"wght" 700;
-  font-size:clamp(22px,3.4vw,30px);margin:0;letter-spacing:-.01em;text-transform:uppercase;
-}
-.sec-head .line{flex:1;height:1px;background:var(--rule)}
-.sec-intro{max-width:70ch;font-size:16.5px;color:var(--ink);margin:-12px 0 26px}
-
-/* ---- about / contact ---- */
-.prose{max-width:68ch;font-size:16.5px;line-height:1.65;margin:0}
-
-/* ---- experience / leadership rows ---- */
-.exp{display:flex;flex-direction:column;gap:0}
-.exp-row{
-  display:grid;grid-template-columns:280px 1fr;gap:24px;
-  padding:18px 0;border-bottom:1px solid var(--rule);
-}
-.exp-row:first-child{border-top:1px solid var(--rule)}
-.exp-role{margin:0;font-weight:600;font-size:15.5px}
-.exp-org{margin:2px 0 0;font-size:13.5px;color:var(--ink-2)}
-.exp-note{margin:0;font-size:15px;color:var(--ink)}
-.exp-row.featured{background:var(--card)}
-.exp-row.featured .exp-role{color:var(--stress)}
-.exp-link{
-  display:inline-block;margin-top:8px;font-family:"IBM Plex Mono",monospace;
-  font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;
-  text-decoration:none;color:var(--stress);
-}
-.exp-link:hover{text-decoration:underline}
-
-/* ---- project hubs ---- */
-.hubs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.hub{border:1px solid var(--rule);background:var(--card);padding:24px}
-.hub h3{
-  font-family:"Archivo",sans-serif;font-variation-settings:"wdth" 108,"wght" 700;
-  font-size:20px;margin:10px 0 10px;letter-spacing:-.01em;text-transform:uppercase;
-}
-.hub p{margin:0 0 16px;font-size:14.5px;color:var(--ink-2);line-height:1.55}
-.hub-links{display:flex;flex-direction:column;gap:8px;list-style:none;margin:0;padding:0}
-.hub-links a{
-  font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.03em;
-  text-decoration:none;color:var(--ink);border-bottom:1px solid var(--rule);
-  padding-bottom:6px;display:block;
-}
-.hub-links a:hover{color:var(--stress);border-color:var(--stress)}
-
-/* ---- capabilities ---- */
-.cap-row{display:grid;grid-template-columns:220px 1fr;gap:24px;padding:14px 0;border-bottom:1px solid var(--rule)}
-.cap-row:first-child{border-top:1px solid var(--rule)}
-.cap-items{margin:0;font-size:15px}
-
-footer{margin-top:64px;border-top:2px solid var(--ink);padding:22px 0 56px}
-.foot-note{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--ink-2);letter-spacing:.02em}
-
-@media (max-width:820px){
-  body{font-size:16px}
-  .titleblock{grid-template-columns:repeat(2,1fr)}
-  .tb-cell{border-bottom:1px solid var(--rule)}
-  .tb-cell:nth-child(2){border-right:none}
-  .tb-cell:nth-child(3),.tb-cell:nth-child(4){border-bottom:none}
-  .tb-cell:nth-child(4){border-right:none}
-  .exp-row{grid-template-columns:1fr;gap:6px}
-  .cap-row{grid-template-columns:1fr;gap:6px}
-  .hubs{grid-template-columns:1fr}
-  .hero{padding:44px 0 30px}
-}
-@media (prefers-reduced-motion:reduce){
-  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
-}
-</style>
-
-<div class="wrap">
+<main class="wrap" id="main">
 
   <header class="hero">
     <div class="eyebrow" id="j-eyebrow"></div>
@@ -353,24 +235,44 @@ footer{margin-top:64px;border-top:2px solid var(--ink);padding:22px 0 56px}
 
   <section class="sec" id="projects">
     <div class="sec-head"><h2>Selected engineering work</h2><span class="line"></span></div>
-    <p class="sec-intro">Start with these projects for mechanical design, robotics hardware, and integration experience.</p>
+    <p class="sec-intro">Mechanical design, robotics hardware, and integration projects, with ongoing work first and completed projects from newest to oldest.</p>
     <div class="hubs" id="j-hubs"></div>
-    <p class="more-work">More work: <a href="projects/intro-cad-cae.html">Bike carrier design &amp; FEA</a> · <a href="projects/mechanical-design.html">Motor-controlled scissors</a> · <a href="projects/defect-detection.html">Vision-to-Arduino prototype</a> · <a href="projects/ai-ml-manufacturing.html">AI/ML coursework</a> · <a href="projects/academic-projects.html">Campus design &amp; leadership</a></p>
+    <p class="more-work">Explore more: <a href="#courses">Courses &amp; projects</a> · <a href="projects/academic-projects.html">Campus design &amp; leadership</a></p>
   </section>
 
-  <section class="sec" id="about">
-    <div class="sec-head"><h2>About</h2><span class="line"></span></div>
-    <p class="prose" id="j-about"></p>
-  </section>
-
-  <section class="sec">
+  <section class="sec" id="experience">
     <div class="sec-head"><h2>Experience</h2><span class="line"></span></div>
     <div class="exp" id="j-exp"></div>
   </section>
 
+  <section class="sec" id="courses" aria-labelledby="courses-heading">
+    <div class="sec-head"><h2 id="courses-heading">Courses &amp; projects</h2><span class="line"></span></div>
+    <p class="sec-intro">Coursework from introductory mechanical engineering through robotics and control, organized by semester. Projects include a folding bike carrier, motorized scissors, and robotic dart throwing in simulation.</p>
+    <ul class="section-links">
+      <li><a href="courses.html">Browse all courses and projects</a></li>
+      <li><a href="courses.html#fall-2026">Fall 2026</a></li>
+      <li><a href="courses.html#spring-2026">Spring 2026</a></li>
+      <li><a href="courses.html#fall-2025">Fall 2025</a></li>
+      <li><a href="courses.html#spring-2025">Spring 2025</a></li>
+      <li><a href="courses.html#fall-2024">Fall 2024</a></li>
+      <li><a href="courses.html#fall-2023">Fall 2023</a></li>
+    </ul>
+  </section>
+
+
+
+
+
   <section class="sec">
-    <div class="sec-head"><h2>Leadership</h2><span class="line"></span></div>
+    <div class="sec-head"><h2>Campus &amp; personal work</h2><span class="line"></span></div>
+    <p class="sec-intro">Design and fabrication outside the classroom, from hockey equipment concepts to stage sets and small personal builds.</p>
     <div class="exp" id="j-lead"></div>
+    <ul class="section-links"><li><a href="projects/academic-projects.html#rethink-the-rink">Rethink the Rink: neck guards &amp; gloves</a></li><li><a href="https://sites.google.com/view/ricardocastro/personal-projects/light-switch-servo">Remote light-switch experiment (earlier portfolio)</a></li></ul>
+  </section>
+
+  <section class="sec" id="about">
+    <div class="sec-head"><h2>About</h2><span class="line"></span></div>
+    <div class="prose" id="j-about"></div>
   </section>
 
 <section class="sec">
@@ -388,7 +290,7 @@ footer{margin-top:64px;border-top:2px solid var(--ink);padding:22px 0 56px}
     <div class="foot-note" id="j-foot"></div>
   </footer>
 
-</div>
+</main>
 
 <script>
 (function(){
@@ -399,7 +301,11 @@ footer{margin-top:64px;border-top:2px solid var(--ink);padding:22px 0 56px}
   $("j-eyebrow").textContent = "Portfolio";
   $("j-name").textContent = SITE.name;
   $("j-thesis").textContent = SITE.thesis;
-  $("j-about").textContent = SITE.about.body;
+  $("j-about").replaceChildren(...SITE.about.paragraphs.map(text => {
+    const paragraph = document.createElement("p");
+    paragraph.textContent = text;
+    return paragraph;
+  }));
   $("j-contact").textContent = SITE.contact.body;
   $("j-foot").textContent = SITE.footerNote;
 
@@ -420,7 +326,7 @@ footer{margin-top:64px;border-top:2px solid var(--ink);padding:22px 0 56px}
         </div>
         <div>
           <p class="exp-note">${esc(e.note)}</p>
-          ${e.href ? `<a class="exp-link" href="${esc(e.href)}">${e.featured ? "Research overview →" : "More →"}</a>` : ""}
+          ${e.href ? `<a class="exp-link" href="${esc(e.href)}">${e.featured ? "Research overview" : "Project overview"}</a>` : ""}
         </div>
       </div>
     `).join("");
@@ -430,6 +336,7 @@ footer{margin-top:64px;border-top:2px solid var(--ink);padding:22px 0 56px}
 
   $("j-hubs").innerHTML = SITE.hubs.map(h => `
     <article class="hub">
+      ${h.image ? `<figure><img src="${esc(h.image)}" alt="${esc(h.alt)}" loading="lazy"><figcaption>${esc(h.caption)}</figcaption></figure>` : ""}
       <div class="eyebrow">${esc(h.eyebrow)}</div>
       <h3>${esc(h.title)}</h3>
       <p>${esc(h.body)}</p>

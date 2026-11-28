@@ -22,7 +22,7 @@
 const PAGE = {
   "category": "Vision & Manufacturing",
   "title": "Vision-to-Arduino defect detection",
-  "subtitle": "A course prototype connecting camera input, Python inference, and a physical LED alert.",
+  "subtitle": "A course prototype connecting camera input, Python inference, and an Arduino alert. I worked on the data and model training.",
   "meta": [
     {
       "label": "Course",
@@ -31,6 +31,10 @@ const PAGE = {
     {
       "label": "Team",
       "value": "Group 2 · Anushree Sabnis, Chirag Satpathy, Juee Chandrachud, Ricky Castro"
+    },
+    {
+      "label": "My role",
+      "value": "Data preparation and model training"
     },
     {
       "label": "Client",
@@ -60,7 +64,7 @@ const PAGE = {
     },
     {
       "heading": "Approach",
-      "body": "We compared YOLOv9 and YOLOv11, then extended training of YOLOv11. A Python inference loop and serial bridge sent detections to an Arduino Uno LED.",
+      "body": "I worked on the dataset and model training. Our team compared YOLOv9 and YOLOv11, then extended training of YOLOv11. The integrated system used a Python inference loop and serial bridge to send detections to an Arduino Uno LED.",
       "media": {
         "type": "empty",
         "src": "../media/defect-training-curves.png",
@@ -70,7 +74,7 @@ const PAGE = {
     },
     {
       "heading": "Results",
-      "body": "The best reported mAP50 was 0.147, so detection accuracy remained limited. The camera, Python, and Arduino pipeline produced a physical alert. More testing is needed to measure false alerts and performance on new parts.",
+      "body": "The demonstration generally produced the intended detections and physical alerts, but performance changed with the camera setup. The best reported mAP50 was 0.147. Camera positioning and limited detection quality remained practical constraints.",
       "media": {
         "type": "empty",
         "src": "../media/defect-hardware.jpg",
@@ -100,7 +104,7 @@ const PAGE = {
       "Arduino Uno + LED"
     ]
   },
-  "takeaway": "We connected model inference to a physical alert. The next technical work is improving detection quality and testing the system on a wider range of parts.",
+  "takeaway": "The demonstration showed how a trained detector could trigger a physical alert. It also made the sensitivity to camera setup visible beyond the training results.",
   "links": [],
   "backHref": "ai-ml-manufacturing.html",
   "backLabel": "← AI/ML for Modern Manufacturing"

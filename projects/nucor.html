@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Industrial sensing &amp; diagnostics · Ricardo Castro</title>
-<meta name="description" content="Vibration analysis software and an embedded crane-orientation display.">
+<meta name="description" content="Industrial vibration monitoring, roll-stand mechanical analysis, and an embedded crane-orientation display.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -15,12 +15,12 @@
 <script>window.NAV_BASE = "../";</script><div id="site-nav"></div>
 <div class="wrap">
 <div class="top"><a class="back" href="../index.html#projects">← Selected work</a></div>
-<header class="article-header"><p class="eyebrow">Nucor · Industry experience</p><h1>Industrial sensing &amp; diagnostics</h1><p class="article-intro">Vibration analysis software and an embedded crane-orientation display.</p></header>
+<header class="article-header"><p class="eyebrow">Nucor · Industry experience</p><h1>Industrial sensing &amp; diagnostics</h1><p class="article-intro">Vibration monitoring, mechanical analysis, and a controller-mounted orientation display.</p></header>
 <main class="article-layout">
-<aside class="article-facts" aria-label="Project facts"><dl><div><dt>Role</dt><dd>Automation Intern</dd></div><div><dt>Timeline</dt><dd>May – Aug 2026</dd></div><div><dt>Work</dt><dd>Diagnostics and sensor integration</dd></div><div><dt>Tools</dt><dd>C# / .NET, signal processing, regression, IMU, ESP32-S3, LCD</dd></div></dl></aside>
-<article class="article-copy" aria-label="Project overview"><p>During my Nucor internship, I worked on two systems: a desktop application for vibration analysis and a crane-orientation display attached to the main remote controller.</p>
-<p>I developed the vibration-anomaly detector in .NET, using signal processing and regression to flag unusual vibration in industrial equipment.</p>
-<p>For the crane display, I integrated an IMU, ESP32-S3, and LCD with a modular attachment to the remote controller. This work combined embedded sensing with the physical mounting and display interface.</p><p class="article-note">Project images, test results, and deployment details are not included in this public overview.</p></article>
+<aside class="article-facts" aria-label="Project facts"><dl><div><dt>Role</dt><dd>Automation Intern</dd></div><div><dt>Timeline</dt><dd>May – Aug 2026</dd></div><div><dt>Work</dt><dd>Monitoring software, mechanical analysis, sensor integration</dd></div><div><dt>Tools</dt><dd>C# / .NET, MQTT, SQL, ridge regression, SolidWorks, IMU, ESP32-S3, LCD</dd></div></dl></aside>
+<article class="article-copy" aria-label="Project overview"><h2>Vibration monitoring</h2><p>I connected vibration sensors over MQTT and stored readings in a cloud SQL database for later analysis. I implemented a ridge-regression model and a web HMI to display vibrations, then explored how multiple inputs could contribute to a machine-health score.</p>
+<h2>Roll-stand analysis</h2><p>I modeled a roll stand in SolidWorks from technical drawings, accounting for tolerances at the chocks and bearing connections. I used rolling-force, torque, and slip calculations to examine forces and stresses in the stand.</p>
+<h2>Crane-direction display</h2><p>After discussing orientation difficulties with operators, I developed an IMU/ESP32-S3/LCD prototype mounted to the main remote controller. The work combined embedded sensing with the physical mounting and display interface.</p><p class="article-note">Project images are not shared publicly.</p></article>
 </main>
 <footer><a class="foot-back" href="../index.html#projects">← Selected work</a><span class="eyebrow">Ricardo Castro</span></footer>
 </div><script src="../nav.js"></script></body></html>

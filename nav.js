@@ -11,27 +11,18 @@
   const base = window.NAV_BASE || "";
 
   const NAV_LINKS = [
-    { label: "Engineering work", children: [
+    { label: "Projects", children: [
+      { label: "Selected work", href: base + "index.html#projects" },
       { label: "Bigfoot walking biped", href: base + "projects/bigfoot.html" },
+      { label: "Industrial sensing", href: base + "projects/nucor.html" },
+      { label: "Hitch-mounted bike carrier", href: base + "projects/intro-cad-cae.html" },
       { label: "Robotic-hand mechanisms", href: base + "projects/origami.html" },
-      { label: "Industrial sensing", href: base + "projects/nucor.html" }
+      { label: "Motor-controlled scissors", href: base + "projects/mechanical-design.html" },
+      { label: "Tilting welding fixture", href: base + "projects/mfi.html" },
+      { label: "Campus design & leadership", href: base + "projects/academic-projects.html" }
     ] },
-    {
-      label: "Campus work",
-      children: [
-        { label: "Rethink the Rink", href: base + "projects/academic-projects.html#rethink-the-rink" },
-        { label: "Greek Sing Sets",  href: base + "projects/academic-projects.html#greek-sing-sets" },
-        { label: "Booth Committee",  href: base + "projects/academic-projects.html#booth-committee" }
-      ]
-    },
-    {
-      label: "Coursework",
-      children: [
-        { label: "AI/ML for Modern Manufacturing", href: base + "projects/ai-ml-manufacturing.html" },
-        { label: "Intro to CAD/CAE",                href: base + "projects/intro-cad-cae.html" },
-        { label: "Mechanical Design",               href: base + "projects/mechanical-design.html" }
-      ]
-    },
+    { label: "Experience", href: base + "index.html#experience" },
+    { label: "Courses", href: base + "courses.html" },
     { label: "About",   href: base + "index.html#about" },
     { label: "Contact", href: base + "index.html#contact" }
   ];
@@ -53,6 +44,7 @@
 
   const nav = document.createElement("nav");
   nav.className = "site-nav";
+  nav.setAttribute("aria-label", "Main navigation");
   nav.innerHTML = `
     <div class="site-nav-wrap">
       <a class="site-nav-name" href="${base}index.html">Ricardo Castro</a>
@@ -85,5 +77,15 @@
   burger.addEventListener("click", () => {
     const open = nav.classList.toggle("nav-open");
     burger.setAttribute("aria-expanded", String(open));
+  });
+  nav.addEventListener("keydown", e => {
+    if (e.key !== "Escape") return;
+    const open = nav.querySelector('.nav-toggle[aria-expanded="true"]');
+    if (open) { open.setAttribute("aria-expanded", "false"); open.focus(); }
+    else if (nav.classList.contains("nav-open")) {
+      nav.classList.remove("nav-open");
+      burger.setAttribute("aria-expanded", "false");
+      burger.focus();
+    }
   });
 })();

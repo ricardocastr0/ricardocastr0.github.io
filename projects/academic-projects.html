@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../nav.css">
-<link rel="stylesheet" href="../subpage.css">
+<link rel="stylesheet" href="../subpage.css?v=20261127-media">
 </head>
 <body>
 <script>window.NAV_BASE = "../";</script>
@@ -20,9 +20,9 @@
 <!-- ============================================================= -->
 <script>
 const PAGE = {
-  "classLabel": "Academic Projects",
-  "title": "Academic Projects",
-  "subtitle": "Design and leadership work carried out through CMU-affiliated projects and organizations, outside of coursework.",
+  "classLabel": "Campus Projects",
+  "title": "Campus design & fabrication",
+  "subtitle": "Short design challenges, stage sets, and collaborative campus builds.",
   "meta": [
     {
       "label": "Scope",
@@ -38,34 +38,66 @@ const PAGE = {
       "id": "rethink-the-rink",
       "title": "Rethink the Rink",
       "meta": "CMU × Covestro × Pittsburgh Penguins · 2024 & 2025",
-      "body": "I led material selection, CAD modeling, and prototyping for two Covestro-sponsored safety challenges. Our teams developed protective glove and neck guard concepts with Covestro engineers and the Pittsburgh Penguins. We explored layered materials for impact protection and range of motion, then presented our findings to the sponsors in 2024 and 2025.",
+      "body": "I worked on neck-guard concepts in 2024 and protective gloves in 2025 through Rethink the Rink with Covestro and the Pittsburgh Penguins. My contributions included material selection, CAD, FEA, and prototyping. We used material evaluations and simulation to guide prototypes built in a short window to demonstrate functionality.",
       "spec": {
-        "value": "2 awards",
-        "label": "Most Innovative Design 2024 · Team MVP 2025"
+        "value": "2024 & 2025",
+        "label": "2024 team design award · 2025 individual Team MVP"
       },
       "stack": [
-        "Material selection",
-        "Prototyping",
+        "Material evaluation",
         "SolidWorks",
-        "Impact testing"
+        "FEA",
+        "Functional prototyping"
       ],
       "hero": {
         "type": "image",
         "src": "../media/rink.png",
-        "note": "Rethink the Rink prototype and project team."
-      }
+        "alt": "Rethink the Rink logo with Pittsburgh Penguins, Carnegie Mellon Engineering, and Covestro logos",
+        "caption": "Rethink the Rink program and partner logos.",
+        "maxWidth": 400
+      },
+      "gallery": [
+        {
+          "type": "image",
+          "src": "../media/rethink-neck-sketch.jpg",
+          "alt": "Annotated sketch of a neck guard concept surrounded by design notes",
+          "caption": "2024 neck protection: concept sketch and design notes.",
+          "maxWidth": 820
+        },
+        {
+          "type": "image",
+          "src": "../media/rethink-neck-prototype.jpg",
+          "alt": "Layered neck-guard prototype with green segments and a black fastening strap",
+          "caption": "2024 neck protection: the team prototype showing its layered construction and fastening strap.",
+          "maxWidth": 820
+        },
+        {
+          "type": "image",
+          "src": "../media/rethink-glove-sketch.jpg",
+          "alt": "Glove palm sketch and material selection notes on a whiteboard",
+          "caption": "2025 gloves: palm design, candidate materials, and evaluation notes.",
+          "maxWidth": 820
+        },
+        {
+          "type": "image",
+          "src": "../media/rethink-glove-concept.png",
+          "alt": "Annotated glove concept highlighting backhand and wrist coverage",
+          "caption": "2025 gloves: annotated concept for protection and wrist coverage.",
+          "maxWidth": 262
+        }
+      ]
     },
     {
       "id": "greek-sing-sets",
       "title": "Greek Sing Sets",
-      "meta": "Phi Delta Theta, CMU · Two productions · Sets Chair",
-      "body": "I have served as Sets Chair for two Greek Sing shows at CMU, leading the design, construction, and backstage deployment of the sets. These student musicals gave me a reason to build large structures for a creative purpose, while learning to work with wood and fabrication tools that were new to me.",
+      "meta": "Phi Delta Theta, CMU · Sets Chair · Featured build: Spring 2025",
+      "body": "I led set design and fabrication for two Greek Sing productions. For the Spring 2025 Barbie show, I managed a $1,700 materials budget and designed a modular staircase that curved through 180°.",
       "details": [
         {
-          "body": "One key element was a modular staircase. With limited fabrication experience and a short build window, I had to learn the tools while helping turn the design into a structure the production could use. I worked in SolidWorks and produced fabrication drawings, then took part in the hands-on build using jigsaws, miter saws, circular saws, and bore bits."
+          "body": "The staircase sections connected with latches and were all mounted on wheels, so the set could be moved in modules and joined for the show. I was responsible for the design and fabrication, using circular saws, jigsaws, and a miter saw."
         },
         {
-          "body": "The work depended on communication with the music, script, and choreography teams. Their needs shaped the set, and I coordinated how the pieces would be moved and used backstage. For the 2025 show, I led more than 200 build hours across more than eight set pieces and managed a $1,700 materials budget."
+          "body": "The work combined wood fabrication with coordination across the music, script, and choreography teams. I had to turn their stage needs into pieces we could build and move within the production schedule."
         }
       ],
       "spec": null,
@@ -77,25 +109,33 @@ const PAGE = {
         "Crew coordination",
         "Stage logistics"
       ],
-      "hero": null
+      "hero": {
+        "type": "image",
+        "src": "../media/greek-sing.png",
+        "alt": "Wooden Greek Sing set with two staircases joined by a raised central platform",
+        "caption": "The Greek Sing staircase set during construction, before painting and stage installation.",
+        "maxWidth": 820
+      }
     },
     {
       "id": "booth-committee",
       "title": "Spring Carnival Booth",
-      "meta": "CMU Spring Carnival · Booth Committee",
-      "body": "Spring Carnival Booth gave me another opportunity to learn woodworking and build at a larger scale. I helped with construction and decoration, worked from technical drawings, and troubleshot attachment points during assembly.",
+      "meta": "CMU Spring Carnival · Three spring semesters",
+      "body": "I helped build Spring Carnival Booth over three spring semesters, coordinating construction work with a chapter of more than 70 members. My contribution was hands-on building: long nights helping turn the team’s designs into the finished structure.",
       "spec": null,
       "stack": [
-        "Fabrication",
-        "Technical drawing reading",
-        "Attachment/assembly troubleshooting"
+        "Wood fabrication",
+        "Assembly",
+        "Team coordination"
       ],
-      "hero": null,
-      "details": [
-        {
-          "body": "Working with the team meant connecting practical construction decisions with a creative design. I was learning unfamiliar tools and materials while collaborating on a structure whose purpose went beyond an engineering assignment."
-        }
-      ]
+      "hero": {
+        "type": "image",
+        "src": "../media/booth.png",
+        "alt": "Completed yellow Clash of Clans themed Spring Carnival Booth with a decorated entrance",
+        "caption": "The team’s finished Spring Carnival Booth. I helped build it; the design was developed by others.",
+        "maxWidth": 545
+      },
+      "details": []
     }
   ],
   "backHref": "../index.html",
@@ -139,18 +179,11 @@ const PAGE = {
   ).join("");
 
   function mediaHTML(m){
-    if(!m) return "";
-    if(m.type === "empty"){
-      return `<div class="frame frame-inline"><div class="frame-empty">
-        <span class="fe-tag">Media to add</span>
-        <span class="fe-note">${esc(m ? m.note : "")}</span>
-
-      </div></div>`;
-    }
+    if(!m || m.type === "empty") return "";
     if(m.type === "video"){
       return `<div class="frame frame-inline"><video src="${esc(m.src)}" controls playsinline preload="metadata"></video></div>`;
     }
-    return `<div class="frame frame-inline"><img src="${esc(m.src)}" alt="${esc(m.alt || m.note || PAGE.title)}" loading="lazy"></div>`;
+    return `<figure class="article-figure" style="max-width:${Number(m.maxWidth) || 820}px"><a href="${esc(m.src)}" target="_blank" rel="noopener" aria-label="Open full-size image: ${esc(m.alt || PAGE.title)}"><img src="${esc(m.src)}" alt="${esc(m.alt || m.note || PAGE.title)}" loading="lazy"></a>${m.caption ? `<figcaption>${esc(m.caption)}</figcaption>` : ""}</figure>`;
   }
 
   $("j-projects").innerHTML = PAGE.projects.map(p => `
@@ -161,6 +194,7 @@ const PAGE = {
       ${(p.details || []).map(d => `<div class="proj-detail">${d.heading ? `<h3>${esc(d.heading)}</h3>` : ""}<p class="proj-body">${esc(d.body)}</p></div>`).join("")}
       ${p.spec ? `<div class="stack-row"><div class="stack-key">${esc(p.spec.label)}</div><div class="stack-val">${esc(p.spec.value)}</div></div>` : ""}
       ${mediaHTML(p.hero)}
+      ${p.gallery ? `<div class="process-gallery">${p.gallery.map(mediaHTML).join("")}</div>` : ""}
       <div class="stack-row"><div class="stack-key">Stack</div><div class="stack-val">${p.stack.map(esc).join(" · ")}</div></div>
     </section>
   `).join("");
